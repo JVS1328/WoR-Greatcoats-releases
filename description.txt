@@ -6,4 +6,4 @@ Officers get the mounted greatcoat with its cape, everyone else the enlisted one
 
 It only changes what you see. Other players see their own game as normal, and you can join any server.
 
-Install it like any mod through the Mod Manager, or drop version.dll into War of Rights\bin\win_x64. It runs next to AdminPlus. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.
+Install it like any mod through the Mod Manager, or drop version.dll into War of Rights\bin\win_x64. It works on its own, and alongside AdminPlus if you use it. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.
