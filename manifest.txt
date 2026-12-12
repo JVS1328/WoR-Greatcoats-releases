@@ -1,0 +1,2 @@
+version v1.0.0
+version.dll 179712 bdb608a8bd99cbadc2c692864a3bc2cca1c94db6a2a23f8b3e5b11995191d58e v1.0.0

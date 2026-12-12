@@ -1,0 +1,6 @@
+Greatcoats 1.0.0
+
+- First release: every Union and Confederate soldier wears the winter greatcoat, all year round.
+- Officers get the mounted greatcoat with its cape; open jackets become the open greatcoat.
+- Works alongside any uniform mod (their jackets turn into greatcoats too) and next to AdminPlus.
+- Client-side and cosmetic: only you see the coats.
