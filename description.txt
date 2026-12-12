@@ -4,6 +4,8 @@ Greatcoats puts every Union and Confederate soldier in the winter greatcoat, all
 
 Officers get the mounted greatcoat with its cape, everyone else the enlisted one, and open jackets become the open greatcoat. It works alongside any uniform mod: their jackets turn into greatcoats too.
 
+You can change it in Options > Gameplay: turn it off, or choose who wears the coat (Union, Confederate, officers, enlisted, and soldiers in shirts or vests).
+
 It only changes what you see. Other players see their own game as normal, and you can join any server.
 
 Install it like any mod through the Mod Manager, or drop version.dll into War of Rights\bin\win_x64. It works on its own, and alongside AdminPlus if you use it. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.
