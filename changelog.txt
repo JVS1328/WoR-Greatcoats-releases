@@ -1,6 +1,7 @@
-Greatcoats 1.1.0
+Greatcoats 1.2.0
 
-- Settings in Options > Gameplay: a Greatcoats section to turn it on or off, and pick who wears the coat: Union,
-  Confederate, officers (caped coat), enlisted, and soldiers in shirts or vests. Everything is on by default.
-- A pick applies and saves straight away. Each row has a description.
-- No settings file: they're kept in your Windows user settings.
+- Greatcoats now loads through the WoR Mod Loader: it's Greatcoats.dll in bin\win_x64\mods instead of version.dll, so
+  it sits alongside any number of other DLL mods. Mod Manager 1.8.0 moves it over on this update with nothing to do on
+  your part.
+- Installing by hand: extract the zip into your War of Rights folder. It brings the loader (bin\win_x64\winmm.dll)
+  with it. If you installed an older Greatcoats by hand, delete bin\win_x64\version.dll.
