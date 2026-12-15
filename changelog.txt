@@ -1,7 +1,5 @@
-Greatcoats 1.2.0
+Greatcoats 1.2.1
 
-- Greatcoats now loads through the WoR Mod Loader: it's Greatcoats.dll in bin\win_x64\mods instead of version.dll, so
-  it sits alongside any number of other DLL mods. Mod Manager 1.8.0 moves it over on this update with nothing to do on
-  your part.
-- Installing by hand: extract the zip into your War of Rights folder. It brings the loader (bin\win_x64\winmm.dll)
-  with it. If you installed an older Greatcoats by hand, delete bin\win_x64\version.dll.
+- Fixed: soldiers in a coat with gauntlets (many cavalry troopers, NCOs and officers) had no hands once in the greatcoat.
+- Fixed: rolled-sleeve shirts showed bare arms through the greatcoat.
+- A coat turned greatcoat now takes all of the greatcoat's own body settings, so it draws exactly like the game's greatcoat.
