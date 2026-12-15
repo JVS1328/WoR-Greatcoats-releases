@@ -1,5 +1,3 @@
-Greatcoats 1.2.1
+Greatcoats 1.2.2
 
-- Fixed: soldiers in a coat with gauntlets (many cavalry troopers, NCOs and officers) had no hands once in the greatcoat.
-- Fixed: rolled-sleeve shirts showed bare arms through the greatcoat.
-- A coat turned greatcoat now takes all of the greatcoat's own body settings, so it draws exactly like the game's greatcoat.
+- Fixed: some soldiers (many NCOs, officers and privates in open jackets) showed with no greatcoat and no hair. A jacket turned greatcoat now still allows everything that could be worn with it, such as rank chevrons and open-jacket shirts, so their kit shows in the greatcoat as it should.
